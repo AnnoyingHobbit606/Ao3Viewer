@@ -4,7 +4,7 @@ import {getTimetables,createTimetable, deleteTimetable, updateTimetable} from ".
 const router=express.Router();
 
 router.get('/',getTimetables);
-router.post('/', createTimetable);
+router.post('/insert', createTimetable);
 router.put('/:id', updateTimetable);
 router.delete('/:id', deleteTimetable);
 

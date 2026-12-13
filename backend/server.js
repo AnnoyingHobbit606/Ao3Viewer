@@ -30,9 +30,9 @@ console.log('req method is '+ req.method +' & req URL is '+req.url);
 next();
 });
 
-app.use('/api/timetables',timetableRoutes);
+app.use('/timetables',timetableRoutes);
 
-app.use('/api/fics',ficRouters);
+app.use('/fics',ficRouters);
 
 console.log(process.env.MONGO_URI);
 
